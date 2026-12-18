@@ -1,0 +1,6 @@
+{
+  "name": "Jay Jalaram Insurance & Investment",
+  "description": "Personalized Mutual Fund SIPs, Term Life, and Health Insurance guidance tailored for Indian families. Book a free 15-minute portfolio and policy audit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
